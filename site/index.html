@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102337">
+  <meta name="description" content="Discover professional football, rugby, cricket, tennis, athletics, darts and cycling events within 15 miles of central London. Browse a rolling 90-day calendar.">
+  <title>Sideline London | Your sporting calendar</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to events</a>
+  <header class="masthead">
+    <div class="masthead-inner shell">
+      <a class="brand" href="./" aria-label="Sideline London home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-text"><strong>SIDELINE</strong><small>LONDON</small></span>
+      </a>
+      <div class="top-right">
+        <span class="eyebrow desktop-only">THE CITY'S LIVE SPORT, ALL IN ONE PLACE</span>
+        <span class="live-indicator"><span class="live-dot"></span><span id="header-status">Calendar loading</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"><div class="court-line court-a"></div><div class="court-line court-b"></div><div class="court-circle"></div></div>
+    <div class="shell hero-content">
+      <div class="hero-copy">
+        <div class="kicker"><span class="kicker-line"></span> LONDON SPORTS CALENDAR</div>
+        <h1>Every match.<br><span>Every moment.</span><br>One city.</h1>
+        <p>Find the sport worth leaving the house for. The best live fixtures and major sporting events, all in one calendar.</p>
+        <div class="hero-badges"><span><strong>15</strong> mile radius</span><span><strong>90</strong> days ahead</span><span><strong>7</strong> sports</span></div>
+      </div>
+      <div class="hero-aside" aria-hidden="true"><div class="issue">LONDON<br>SPORTS<br>GUIDE</div><div class="issue-year">01 <span>/</span> 07</div><div class="arc arc-one"></div><div class="arc arc-two"></div></div>
+    </div>
+  </section>
+
+  <main class="shell app-layout" id="main">
+    <aside class="sidebar" aria-label="Calendar and filters">
+      <section class="panel calendar-panel" aria-labelledby="calendar-heading">
+        <div class="panel-heading"><div><span class="mini-label">EXPLORE BY DATE</span><h2 id="calendar-heading">The calendar</h2></div><button class="today-button" type="button" id="today-button">Today</button></div>
+        <div class="month-navigation"><button type="button" class="icon-button" id="prev-month" aria-label="Previous month"><span aria-hidden="true">‹</span></button><strong id="month-label" aria-live="polite"></strong><button type="button" class="icon-button" id="next-month" aria-label="Next month"><span aria-hidden="true">›</span></button></div>
+        <div id="calendar-grid" class="calendar-grid" aria-label="Choose a date"></div>
+        <div class="calendar-legend"><span class="legend-dot"></span> Dates with events have a dot <span class="legend-spacer"></span><span id="window-label"></span></div>
+      </section>
+
+      <section class="panel filters-panel" aria-labelledby="filters-heading">
+        <div class="panel-heading"><div><span class="mini-label">MAKE IT YOURS</span><h2 id="filters-heading">Filter by sport</h2></div><button id="reset-filters" type="button" class="text-button">Reset</button></div>
+        <div class="sport-filter-grid" id="sport-filters"></div>
+        <div class="filter-footer"><span><span id="selected-count">7</span> of 7 sports selected</span><span class="filter-circle" aria-hidden="true">↗</span></div>
+      </section>
+      <div class="info-note"><div class="info-line">↗</div><p><strong>Just the good stuff.</strong><br>Professional competition and major spectator events. No local park runs or grassroots listings.</p></div>
+    </aside>
+
+    <section class="results" aria-labelledby="events-heading">
+      <div class="results-header">
+        <div><span class="mini-label">YOUR NEXT DAY OUT</span><h2 id="events-heading">What's on <span class="heading-accent">in London.</span></h2><p class="results-subtitle" id="results-subtitle">Loading the latest calendar…</p></div>
+        <div class="results-tools"><button type="button" class="plain-icon" id="share-button" title="Copy a link to this view" aria-label="Copy link">↗</button></div>
+      </div>
+      <div class="results-controls">
+        <div class="view-switch" role="group" aria-label="Date range"><button type="button" class="view-button active" id="view-day" aria-pressed="true">Selected day</button><button type="button" class="view-button" id="view-week" aria-pressed="false">Next 7 days</button></div>
+        <div class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><circle cx="10.7" cy="10.7" r="6.7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><label for="search-events" class="sr-only">Search events or venues</label><input id="search-events" autocomplete="off" type="search" placeholder="Search events or venues…"></div>
+      </div>
+      <div id="results-notice" class="results-notice" hidden></div>
+      <div class="list-meta"><div><span class="orange-square"></span><span id="active-date-label">Selected date</span></div><span class="event-count" id="event-count">0 events</span></div>
+      <div class="event-list" id="event-list" aria-live="polite"></div>
+      <div class="bottom-actions"><button type="button" class="button-secondary" id="next-events" hidden>Jump to next event date <span aria-hidden="true">→</span></button><button type="button" class="button-secondary" id="download-ics">Download shown events <span aria-hidden="true">↓</span></button></div>
+      <section class="coverage" aria-labelledby="coverage-title"><button class="coverage-trigger" id="coverage-toggle" type="button" aria-expanded="false"><span><strong id="coverage-title">Where the fixtures come from</strong><small id="coverage-summary">Daily sources, official calendars and curated listings</small></span><span class="coverage-chevron" aria-hidden="true">⌄</span></button><div class="coverage-body" id="coverage-body" hidden></div></section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-inner"><div><strong>SIDELINE<span class="footer-dot">.</span></strong><span>London, by date.</span></div><p>Distances are straight-line from Charing Cross. Times are UK local. Fixtures can change — always confirm details with the organiser before travelling.</p><span>MADE FOR THE STANDS, NOT THE SOFA.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./data/events-bundle.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

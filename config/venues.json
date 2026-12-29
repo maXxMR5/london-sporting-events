@@ -1,0 +1,352 @@
+[
+  {
+    "id": "emirates",
+    "name": "Emirates Stadium",
+    "lat": 51.5549,
+    "lon": -0.1084,
+    "teams": [
+      "Arsenal",
+      "Arsenal FC"
+    ],
+    "url": "https://www.arsenal.com/fixtures"
+  },
+  {
+    "id": "tottenham",
+    "name": "Tottenham Hotspur Stadium",
+    "lat": 51.6042,
+    "lon": -0.0662,
+    "teams": [
+      "Tottenham",
+      "Tottenham Hotspur",
+      "Tottenham Hotspur FC",
+      "Spurs"
+    ],
+    "url": "https://www.tottenhamhotspur.com/fixtures/"
+  },
+  {
+    "id": "stamford-bridge",
+    "name": "Stamford Bridge",
+    "lat": 51.4816,
+    "lon": -0.1909,
+    "teams": [
+      "Chelsea",
+      "Chelsea FC"
+    ],
+    "url": "https://www.chelseafc.com/en/matches"
+  },
+  {
+    "id": "craven-cottage",
+    "name": "Craven Cottage",
+    "lat": 51.4749,
+    "lon": -0.2217,
+    "teams": [
+      "Fulham",
+      "Fulham FC"
+    ],
+    "url": "https://www.fulhamfc.com/fixtures"
+  },
+  {
+    "id": "gtech",
+    "name": "Gtech Community Stadium",
+    "lat": 51.4907,
+    "lon": -0.2887,
+    "teams": [
+      "Brentford",
+      "Brentford FC"
+    ],
+    "url": "https://www.brentfordfc.com/en/matches"
+  },
+  {
+    "id": "selhurst-park",
+    "name": "Selhurst Park",
+    "lat": 51.3983,
+    "lon": -0.0855,
+    "teams": [
+      "Crystal Palace",
+      "Crystal Palace FC"
+    ],
+    "url": "https://www.cpfc.co.uk/matches"
+  },
+  {
+    "id": "london-stadium",
+    "name": "London Stadium",
+    "lat": 51.5386,
+    "lon": -0.0165,
+    "teams": [
+      "West Ham",
+      "West Ham United",
+      "West Ham United FC"
+    ],
+    "url": "https://www.whufc.com/fixtures"
+  },
+  {
+    "id": "loftus-road",
+    "name": "MATRADE Loftus Road",
+    "lat": 51.5092,
+    "lon": -0.2322,
+    "teams": [
+      "QPR",
+      "Queens Park Rangers",
+      "Queens Park Rangers FC"
+    ],
+    "url": "https://www.qpr.co.uk/fixtures"
+  },
+  {
+    "id": "the-den",
+    "name": "The Den",
+    "lat": 51.4859,
+    "lon": -0.0508,
+    "teams": [
+      "Millwall",
+      "Millwall FC"
+    ],
+    "url": "https://www.millwallfc.co.uk/fixtures"
+  },
+  {
+    "id": "the-valley",
+    "name": "The Valley",
+    "lat": 51.4865,
+    "lon": 0.0364,
+    "teams": [
+      "Charlton",
+      "Charlton Athletic",
+      "Charlton Athletic FC"
+    ],
+    "url": "https://www.charltonafc.com/fixtures"
+  },
+  {
+    "id": "plough-lane",
+    "name": "Plough Lane",
+    "lat": 51.4317,
+    "lon": -0.1862,
+    "teams": [
+      "AFC Wimbledon",
+      "Wimbledon"
+    ],
+    "url": "https://www.afcwimbledon.co.uk/fixtures"
+  },
+  {
+    "id": "brisbane-road",
+    "name": "Brisbane Road",
+    "lat": 51.5602,
+    "lon": -0.0126,
+    "teams": [
+      "Leyton Orient",
+      "Leyton Orient FC"
+    ],
+    "url": "https://www.leytonorient.com/fixtures"
+  },
+  {
+    "id": "hayes-lane",
+    "name": "Hayes Lane",
+    "lat": 51.3907,
+    "lon": 0.0217,
+    "teams": [
+      "Bromley",
+      "Bromley FC"
+    ],
+    "url": "https://www.bromleyfc.co.uk/fixtures"
+  },
+  {
+    "id": "gander-green-lane",
+    "name": "VBS Community Stadium",
+    "lat": 51.3678,
+    "lon": -0.2055,
+    "teams": [
+      "Sutton United",
+      "Sutton United FC"
+    ],
+    "url": "https://www.suttonunited.net/fixtures/"
+  },
+  {
+    "id": "grosvenor-vale",
+    "name": "Grosvenor Vale",
+    "lat": 51.5697,
+    "lon": -0.4243,
+    "teams": [
+      "Wealdstone",
+      "Wealdstone FC"
+    ],
+    "url": "https://www.wealdstone-fc.com/"
+  },
+  {
+    "id": "the-hive",
+    "name": "The Hive",
+    "lat": 51.6156,
+    "lon": -0.2915,
+    "teams": [
+      "Barnet",
+      "Barnet FC"
+    ],
+    "url": "https://www.barnetfc.com/fixtures"
+  },
+  {
+    "id": "victoria-road",
+    "name": "Victoria Road",
+    "lat": 51.5481,
+    "lon": 0.1584,
+    "teams": [
+      "Dagenham & Redbridge",
+      "Dagenham and Redbridge",
+      "Dagenham & Redbridge FC"
+    ],
+    "url": "https://www.daggers.co.uk/fixtures"
+  },
+  {
+    "id": "meadow-park",
+    "name": "Meadow Park",
+    "lat": 51.6616,
+    "lon": -0.2706,
+    "teams": [
+      "Boreham Wood",
+      "Boreham Wood FC"
+    ],
+    "url": "https://www.borehamwoodfootballclub.co.uk/"
+  },
+  {
+    "id": "bridge-avenue",
+    "name": "Hornchurch Stadium",
+    "lat": 51.5605,
+    "lon": 0.2153,
+    "teams": [
+      "Hornchurch",
+      "Hornchurch FC"
+    ],
+    "url": "https://www.hornchurchfc.com/"
+  },
+  {
+    "id": "wembley",
+    "name": "Wembley Stadium",
+    "lat": 51.556,
+    "lon": -0.2796,
+    "teams": [
+      "England",
+      "England Men"
+    ],
+    "url": "https://www.wembleystadium.com/events"
+  },
+  {
+    "id": "allianz-twickenham",
+    "name": "Allianz Stadium, Twickenham",
+    "lat": 51.4559,
+    "lon": -0.3419,
+    "teams": [
+      "England Rugby"
+    ],
+    "url": "https://www.englandrugby.com/"
+  },
+  {
+    "id": "the-stoop",
+    "name": "Twickenham Stoop",
+    "lat": 51.4505,
+    "lon": -0.3418,
+    "teams": [
+      "Harlequins"
+    ],
+    "url": "https://www.quins.co.uk/"
+  },
+  {
+    "id": "stonex",
+    "name": "StoneX Stadium",
+    "lat": 51.604,
+    "lon": -0.2252,
+    "teams": [
+      "Saracens"
+    ],
+    "url": "https://saracens.com/"
+  },
+  {
+    "id": "lords",
+    "name": "Lord's Cricket Ground",
+    "lat": 51.5295,
+    "lon": -0.1727,
+    "teams": [
+      "Middlesex",
+      "London Spirit"
+    ],
+    "url": "https://www.lords.org/"
+  },
+  {
+    "id": "the-oval",
+    "name": "The Kia Oval",
+    "lat": 51.4837,
+    "lon": -0.1151,
+    "teams": [
+      "Surrey",
+      "Oval Invincibles"
+    ],
+    "url": "https://www.kiaoval.com/"
+  },
+  {
+    "id": "wimbledon-tennis",
+    "name": "All England Lawn Tennis Club",
+    "lat": 51.4336,
+    "lon": -0.2141,
+    "teams": [],
+    "url": "https://www.wimbledon.com/"
+  },
+  {
+    "id": "queens",
+    "name": "Queen's Club",
+    "lat": 51.4893,
+    "lon": -0.2136,
+    "teams": [],
+    "url": "https://www.lta.org.uk/"
+  },
+  {
+    "id": "alexandra-palace",
+    "name": "Alexandra Palace",
+    "lat": 51.5941,
+    "lon": -0.1295,
+    "teams": [],
+    "url": "https://www.alexandrapalace.com/"
+  },
+  {
+    "id": "copper-box",
+    "name": "Copper Box Arena",
+    "lat": 51.5445,
+    "lon": -0.0199,
+    "teams": [],
+    "url": "https://copperboxarena.org.uk/"
+  },
+  {
+    "id": "lee-valley-velopark",
+    "name": "Lee Valley VeloPark",
+    "lat": 51.5506,
+    "lon": -0.0151,
+    "teams": [],
+    "url": "https://www.better.org.uk/leisure-centre/lee-valley/velopark"
+  },
+  {
+    "id": "lee-valley-athletics",
+    "name": "Lee Valley Athletics Centre",
+    "lat": 51.6362,
+    "lon": -0.0431,
+    "teams": [],
+    "url": "https://www.better.org.uk/leisure-centre/lee-valley/athletics-centre"
+  },
+  {
+    "id": "olympic-park",
+    "name": "Queen Elizabeth Olympic Park",
+    "lat": 51.5439,
+    "lon": -0.0153,
+    "teams": [],
+    "url": "https://www.queenelizabetholympicpark.co.uk/"
+  },
+  {
+    "id": "o2-arena",
+    "name": "The O2",
+    "lat": 51.503,
+    "lon": 0.0032,
+    "teams": [],
+    "url": "https://www.theo2.co.uk/"
+  },
+  {
+    "id": "excel",
+    "name": "ExCeL London",
+    "lat": 51.5081,
+    "lon": 0.029,
+    "teams": [],
+    "url": "https://www.excel.london/"
+  }
+]
