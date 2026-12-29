@@ -1,15 +1,592 @@
 [
-  {"sport":"Darts","title":"PDC World Darts Championship — Afternoon session","date":"2026-12-29","time":"12:30","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Evening session","date":"2026-12-29","time":"19:00","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Afternoon session","date":"2026-12-30","time":"12:30","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Evening session","date":"2026-12-30","time":"19:00","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Quarter-finals (afternoon)","date":"2027-01-01","time":"12:30","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Quarter-finals (evening)","date":"2027-01-01","time":"19:00","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Semi-finals","date":"2027-01-02","time":"19:30","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Darts","title":"PDC World Darts Championship — Final","date":"2027-01-03","time":"20:00","competition":"PDC World Championship","venue_id":"alexandra-palace","source_url":"https://ideo.pdc.tv/wcfaq","verified_at":"2026-12-29"},
-  {"sport":"Tennis","title":"Great Britain v Peru — Davis Cup Qualifiers, day 1","date":"2027-02-05","time":null,"competition":"Davis Cup","venue_id":"copper-box","source_url":"https://www.lta.org.uk/fan-zone/gb-teams/davis-cup/visitor-information/","verified_at":"2026-12-29"},
-  {"sport":"Tennis","title":"Great Britain v Peru — Davis Cup Qualifiers, day 2","date":"2027-02-06","time":null,"competition":"Davis Cup","venue_id":"copper-box","source_url":"https://www.lta.org.uk/fan-zone/gb-teams/davis-cup/visitor-information/","verified_at":"2026-12-29"},
-  {"sport":"Rugby Union","title":"England v France","date":"2027-02-14","time":"15:10","competition":"Men's Six Nations","venue_id":"allianz-twickenham","source_url":"https://www.sixnationsrugby.com/en/m6n/fixtures/2027/england-v-france/292028","verified_at":"2026-12-29"},
-  {"sport":"Rugby Union","title":"England v Italy","date":"2027-02-20","time":"16:40","competition":"Men's Six Nations","venue_id":"allianz-twickenham","source_url":"https://www.richmond.gov.uk/twickenham_events","verified_at":"2026-12-29"},
-  {"sport":"Rugby Union","title":"England v Scotland","date":"2027-03-13","time":"16:40","competition":"Men's Six Nations","venue_id":"allianz-twickenham","source_url":"https://www.sixnationsrugby.com/en/news/1270391/england-guinness-six-nations-2027-fixtures-dates-kick-off-times-and-venues","verified_at":"2026-12-29"}
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Afternoon session",
+    "date": "2026-12-29",
+    "time": "12:30",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Evening session",
+    "date": "2026-12-29",
+    "time": "19:00",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Eastleigh",
+    "date": "2026-12-29",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Afternoon session",
+    "date": "2026-12-30",
+    "time": "12:30",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Evening session",
+    "date": "2026-12-30",
+    "time": "19:00",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Quarter-finals (afternoon)",
+    "date": "2027-01-01",
+    "time": "12:30",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Quarter-finals (evening)",
+    "date": "2027-01-01",
+    "time": "19:00",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Semi-finals",
+    "date": "2027-01-02",
+    "time": "19:30",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Harrogate Town",
+    "date": "2027-01-02",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Aldershot Town",
+    "date": "2027-01-02",
+    "time": "13:00",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Saracens v Bath Rugby",
+    "date": "2027-01-02",
+    "time": "15:05",
+    "competition": "Gallagher PREM",
+    "venue_id": "stonex",
+    "source_url": "https://saracens.com/saracens-men-confirm-fixtures-for-26-27-gallagher-prem-season/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Darts",
+    "title": "PDC World Darts Championship — Final",
+    "date": "2027-01-03",
+    "time": "20:00",
+    "competition": "PDC World Championship",
+    "venue_id": "alexandra-palace",
+    "source_url": "https://ideo.pdc.tv/wcfaq",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Woking",
+    "date": "2027-01-09",
+    "time": "12:30",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Harlequins v RC Toulon",
+    "date": "2027-01-15",
+    "time": "20:00",
+    "competition": "EPCR Challenge Cup",
+    "venue_id": "the-stoop",
+    "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Harlequins v Gloucester",
+    "date": "2027-01-22",
+    "time": "19:45",
+    "competition": "Gallagher PREM",
+    "venue_id": "the-stoop",
+    "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v FC Halifax Town",
+    "date": "2027-01-23",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Harlequins Women v Saracens Women",
+    "date": "2027-01-23",
+    "time": "15:00",
+    "competition": "Premiership Women's Rugby",
+    "venue_id": "the-stoop",
+    "source_url": "https://www.ticketmaster.co.uk/harlequins-tickets/artist/35433",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Hornchurch",
+    "date": "2027-01-26",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Altrincham",
+    "date": "2027-01-27",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Woking",
+    "date": "2027-01-30",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v AFC Fylde",
+    "date": "2027-01-30",
+    "time": "12:30",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Tennis",
+    "title": "Great Britain v Peru — Davis Cup Qualifiers, day 1",
+    "date": "2027-02-05",
+    "time": null,
+    "competition": "Davis Cup",
+    "venue_id": "copper-box",
+    "source_url": "https://www.lta.org.uk/fan-zone/gb-teams/davis-cup/visitor-information/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Southend United",
+    "date": "2027-02-06",
+    "time": "17:30",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Tennis",
+    "title": "Great Britain v Peru — Davis Cup Qualifiers, day 2",
+    "date": "2027-02-06",
+    "time": null,
+    "competition": "Davis Cup",
+    "venue_id": "copper-box",
+    "source_url": "https://www.lta.org.uk/fan-zone/gb-teams/davis-cup/visitor-information/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Harlequins v Newcastle Red Bulls",
+    "date": "2027-02-12",
+    "time": "19:45",
+    "competition": "PREM Rugby Cup",
+    "venue_id": "the-stoop",
+    "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Solihull Moors",
+    "date": "2027-02-13",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "England v France",
+    "date": "2027-02-14",
+    "time": "15:10",
+    "competition": "Men's Six Nations",
+    "venue_id": "allianz-twickenham",
+    "source_url": "https://www.sixnationsrugby.com/en/m6n/fixtures/2027/england-v-france/292028",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Tamworth",
+    "date": "2027-02-16",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Forest Green Rovers",
+    "date": "2027-02-16",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Tamworth",
+    "date": "2027-02-19",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v FC Halifax Town",
+    "date": "2027-02-20",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "England v Italy",
+    "date": "2027-02-20",
+    "time": "16:40",
+    "competition": "Men's Six Nations",
+    "venue_id": "allianz-twickenham",
+    "source_url": "https://www.richmond.gov.uk/twickenham_events",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Scunthorpe United",
+    "date": "2027-02-23",
+    "time": "19:00",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Forest Green Rovers",
+    "date": "2027-02-27",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Worthing",
+    "date": "2027-02-27",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Harlequins v Saracens",
+    "date": "2027-02-27",
+    "time": "15:00",
+    "competition": "PREM Rugby Cup",
+    "venue_id": "the-stoop",
+    "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Gateshead",
+    "date": "2027-03-06",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Worthing",
+    "date": "2027-03-09",
+    "time": "19:00",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Sutton United",
+    "date": "2027-03-09",
+    "time": "19:45",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Barrow",
+    "date": "2027-03-13",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "England v Scotland",
+    "date": "2027-03-13",
+    "time": "16:40",
+    "competition": "Men's Six Nations",
+    "venue_id": "allianz-twickenham",
+    "source_url": "https://www.sixnationsrugby.com/en/news/1270391/england-guinness-six-nations-2027-fixtures-dates-kick-off-times-and-venues",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Eastleigh",
+    "date": "2027-03-20",
+    "time": "12:30",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Wealdstone v Boston United",
+    "date": "2027-03-20",
+    "time": "12:30",
+    "competition": "National League",
+    "venue_id": "grosvenor-vale",
+    "source_url": "https://www.wealdstonefc.com/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Saracens v Harlequins",
+    "date": "2027-03-20",
+    "time": "15:00",
+    "competition": "Gallagher PREM",
+    "venue_id": "tottenham",
+    "source_url": "https://saracens.com/5-must-attend-saracens-fixtures/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Boreham Wood v Hornchurch",
+    "date": "2027-03-26",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "meadow-park",
+    "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Rugby Union",
+    "title": "Harlequins v Exeter Chiefs",
+    "date": "2027-03-27",
+    "time": null,
+    "competition": "Gallagher PREM",
+    "venue_id": "the-stoop",
+    "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Football",
+    "title": "Sutton United v Yeovil Town",
+    "date": "2027-03-29",
+    "time": "15:00",
+    "competition": "National League",
+    "venue_id": "gander-green-lane",
+    "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Derbyshire — Day 1",
+    "date": "2027-04-02",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Derbyshire — Day 2",
+    "date": "2027-04-03",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Derbyshire — Day 3",
+    "date": "2027-04-04",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Derbyshire — Day 4",
+    "date": "2027-04-05",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Leicestershire — Day 1",
+    "date": "2027-04-09",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Leicestershire — Day 2",
+    "date": "2027-04-10",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Leicestershire — Day 3",
+    "date": "2027-04-11",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Leicestershire — Day 4",
+    "date": "2027-04-12",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Lancashire — Day 1",
+    "date": "2027-04-30",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Lancashire — Day 2",
+    "date": "2027-05-01",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Lancashire — Day 3",
+    "date": "2027-05-02",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "sport": "Cricket",
+    "title": "Middlesex v Lancashire — Day 4",
+    "date": "2027-05-03",
+    "time": null,
+    "competition": "County Championship",
+    "venue_id": "lords",
+    "source_url": "https://www.lords.org/lords/news-stories/middlesex-fixtures-announced",
+    "verified_at": "2026-12-29"
+  }
 ]
