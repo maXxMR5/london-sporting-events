@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:27:44Z",
+  "generated_at": "2026-12-29T14:29:04Z",
   "window_start": "2026-12-29",
   "window_end": "2027-03-28",
   "radius_miles": 15,
@@ -59,7 +59,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Tottenham Hotspur FC-Brighton & Hove Albion FC"
     },
     {
@@ -78,8 +78,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Portsmouth FC"
+    },
+    {
+      "id": "cd6bb5f9e330a7eb",
+      "sport": "Football",
+      "title": "Wealdstone v Eastleigh",
+      "date": "2026-12-29",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Eastleigh"
     },
     {
       "id": "a5214cee35a9eb4b",
@@ -135,7 +154,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-AFC Bournemouth"
     },
     {
@@ -154,7 +173,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Arsenal FC"
     },
     {
@@ -211,8 +230,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Wolverhampton Wanderers FC"
+    },
+    {
+      "id": "dbee13e87cb48338",
+      "sport": "Football",
+      "title": "Wealdstone v Aldershot Town",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Aldershot Town"
     },
     {
       "id": "1900882dc7950721",
@@ -230,7 +268,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Ipswich Town FC"
     },
     {
@@ -249,8 +287,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Brentford FC-Crystal Palace FC"
+    },
+    {
+      "id": "99242033a6c7735c",
+      "sport": "Football",
+      "title": "Sutton United v Harrogate Town",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v Harrogate Town"
+    },
+    {
+      "id": "15534c05fcad9d5e",
+      "sport": "Rugby Union",
+      "title": "Saracens v Bath Rugby",
+      "date": "2027-01-02",
+      "time": "15:05",
+      "competition": "Gallagher PREM",
+      "venue_id": "stonex",
+      "venue": "StoneX Stadium",
+      "lat": 51.604,
+      "lon": -0.2252,
+      "distance_miles": 7.9,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://saracens.com/saracens-men-confirm-fixtures-for-26-27-gallagher-prem-season/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Saracens v Bath Rugby"
     },
     {
       "id": "ff9cd7a0d5e6aad4",
@@ -287,7 +363,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Chelsea FC-Newcastle United FC"
     },
     {
@@ -325,7 +401,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Brentford FC"
     },
     {
@@ -344,7 +420,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-Chelsea FC"
     },
     {
@@ -363,8 +439,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Tottenham Hotspur FC"
+    },
+    {
+      "id": "5bd189f10d27d43b",
+      "sport": "Football",
+      "title": "Boreham Wood v Woking",
+      "date": "2027-01-09",
+      "time": "12:30",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Woking"
+    },
+    {
+      "id": "c569f83c623fa48f",
+      "sport": "Rugby Union",
+      "title": "Harlequins v RC Toulon",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "competition": "EPCR Challenge Cup",
+      "venue_id": "the-stoop",
+      "venue": "Twickenham Stoop",
+      "lat": 51.4505,
+      "lon": -0.3418,
+      "distance_miles": 10.0,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Harlequins v RC Toulon"
     },
     {
       "id": "05a9aa90aa2b42ca",
@@ -382,7 +496,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Brentford FC-Brighton & Hove Albion FC"
     },
     {
@@ -401,7 +515,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Chelsea FC-Sunderland AFC"
     },
     {
@@ -420,7 +534,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Tottenham Hotspur FC-Leeds United FC"
     },
     {
@@ -439,7 +553,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-Watford FC"
     },
     {
@@ -458,7 +572,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-Birmingham City FC"
     },
     {
@@ -477,8 +591,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Swansea City AFC"
+    },
+    {
+      "id": "7d775c9d86f232fd",
+      "sport": "Rugby Union",
+      "title": "Harlequins v Gloucester",
+      "date": "2027-01-22",
+      "time": "19:45",
+      "competition": "Gallagher PREM",
+      "venue_id": "the-stoop",
+      "venue": "Twickenham Stoop",
+      "lat": 51.4505,
+      "lon": -0.3418,
+      "distance_miles": 10.0,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Harlequins v Gloucester"
     },
     {
       "id": "65b418d30aff93e5",
@@ -496,8 +629,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Newcastle United FC"
+    },
+    {
+      "id": "5485c3c739024078",
+      "sport": "Football",
+      "title": "Boreham Wood v FC Halifax Town",
+      "date": "2027-01-23",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v FC Halifax Town"
     },
     {
       "id": "edf70db72d91c82f",
@@ -515,7 +667,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-Tottenham Hotspur FC"
     },
     {
@@ -534,8 +686,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Aston Villa FC"
+    },
+    {
+      "id": "01ad2f9f59c0176d",
+      "sport": "Rugby Union",
+      "title": "Harlequins Women v Saracens Women",
+      "date": "2027-01-23",
+      "time": "15:00",
+      "competition": "Premiership Women's Rugby",
+      "venue_id": "the-stoop",
+      "venue": "Twickenham Stoop",
+      "lat": 51.4505,
+      "lon": -0.3418,
+      "distance_miles": 10.0,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.ticketmaster.co.uk/harlequins-tickets/artist/35433",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Harlequins Women v Saracens Women"
     },
     {
       "id": "c178647f0fbe8cfd",
@@ -553,7 +724,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-Middlesbrough FC"
     },
     {
@@ -572,8 +743,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-Southampton FC"
+    },
+    {
+      "id": "e0a183b95100d6ef",
+      "sport": "Football",
+      "title": "Sutton United v Hornchurch",
+      "date": "2027-01-26",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v Hornchurch"
     },
     {
       "id": "83a3ef66fd618e99",
@@ -591,8 +781,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Birmingham City FC"
+    },
+    {
+      "id": "c8ab83acce189ece",
+      "sport": "Football",
+      "title": "Wealdstone v Altrincham",
+      "date": "2027-01-27",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Altrincham"
     },
     {
       "id": "792b6bfa3956b5f4",
@@ -610,8 +819,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Cardiff City FC"
+    },
+    {
+      "id": "1a09793bdbafba1e",
+      "sport": "Football",
+      "title": "Wealdstone v AFC Fylde",
+      "date": "2027-01-30",
+      "time": "12:30",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v AFC Fylde"
     },
     {
       "id": "e1f184b882d27a52",
@@ -629,7 +857,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Brentford FC-Manchester United FC"
     },
     {
@@ -648,8 +876,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Chelsea FC-Nottingham Forest FC"
+    },
+    {
+      "id": "9e4f8a19937d0ca9",
+      "sport": "Football",
+      "title": "Sutton United v Woking",
+      "date": "2027-01-30",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v Woking"
     },
     {
       "id": "7546f2a883a6057b",
@@ -667,7 +914,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Tottenham Hotspur FC-Sunderland AFC"
     },
     {
@@ -686,7 +933,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-West Bromwich Albion FC"
     },
     {
@@ -705,7 +952,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Blackburn Rovers FC"
     },
     {
@@ -743,7 +990,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Liverpool FC"
     },
     {
@@ -762,7 +1009,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-Coventry City FC"
     },
     {
@@ -781,8 +1028,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Manchester City FC"
+    },
+    {
+      "id": "62b9e64afd218ad1",
+      "sport": "Football",
+      "title": "Boreham Wood v Southend United",
+      "date": "2027-02-06",
+      "time": "17:30",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Southend United"
     },
     {
       "id": "b8bef39e688b49c4",
@@ -800,7 +1066,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-Wolverhampton Wanderers FC"
     },
     {
@@ -819,7 +1085,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-Millwall FC"
     },
     {
@@ -857,7 +1123,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-Brentford FC"
     },
     {
@@ -876,7 +1142,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Nottingham Forest FC"
     },
     {
@@ -895,8 +1161,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Tottenham Hotspur FC-Manchester City FC"
+    },
+    {
+      "id": "835c1f42258c4101",
+      "sport": "Rugby Union",
+      "title": "Harlequins v Newcastle Red Bulls",
+      "date": "2027-02-12",
+      "time": "19:45",
+      "competition": "PREM Rugby Cup",
+      "venue_id": "the-stoop",
+      "venue": "Twickenham Stoop",
+      "lat": 51.4505,
+      "lon": -0.3418,
+      "distance_miles": 10.0,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Harlequins v Newcastle Red Bulls"
+    },
+    {
+      "id": "fb33990bff8a07f2",
+      "sport": "Football",
+      "title": "Boreham Wood v Solihull Moors",
+      "date": "2027-02-13",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Solihull Moors"
     },
     {
       "id": "9ae5e65faf80f9cf",
@@ -914,7 +1218,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Blackburn Rovers FC"
     },
     {
@@ -933,7 +1237,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-West Bromwich Albion FC"
     },
     {
@@ -956,6 +1260,44 @@
       "source_id": "England v France"
     },
     {
+      "id": "b45ee729ae372603",
+      "sport": "Football",
+      "title": "Sutton United v Tamworth",
+      "date": "2027-02-16",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v Tamworth"
+    },
+    {
+      "id": "69b34a53a4ffda7b",
+      "sport": "Football",
+      "title": "Wealdstone v Forest Green Rovers",
+      "date": "2027-02-16",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Forest Green Rovers"
+    },
+    {
       "id": "06bc33d58772e57f",
       "sport": "Football",
       "title": "Charlton Athletic FC v Burnley FC",
@@ -971,7 +1313,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-Burnley FC"
     },
     {
@@ -990,8 +1332,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Lincoln City FC"
+    },
+    {
+      "id": "b51ab3f55cfdbac1",
+      "sport": "Football",
+      "title": "Wealdstone v Tamworth",
+      "date": "2027-02-19",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Tamworth"
     },
     {
       "id": "5ecd16ed86421c98",
@@ -1009,7 +1370,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Fulham FC"
     },
     {
@@ -1028,7 +1389,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Brentford FC-Coventry City FC"
     },
     {
@@ -1047,8 +1408,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Chelsea FC-Ipswich Town FC"
+    },
+    {
+      "id": "9fc20440e06626c6",
+      "sport": "Football",
+      "title": "Sutton United v FC Halifax Town",
+      "date": "2027-02-20",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v FC Halifax Town"
     },
     {
       "id": "7481459abf7a2f63",
@@ -1085,7 +1465,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-Cardiff City FC"
     },
     {
@@ -1104,8 +1484,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Millwall FC"
+    },
+    {
+      "id": "cbbdb507c2b7215d",
+      "sport": "Football",
+      "title": "Boreham Wood v Scunthorpe United",
+      "date": "2027-02-23",
+      "time": "19:00",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Scunthorpe United"
+    },
+    {
+      "id": "e38d10e9fbdcc31e",
+      "sport": "Football",
+      "title": "Boreham Wood v Forest Green Rovers",
+      "date": "2027-02-27",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Forest Green Rovers"
     },
     {
       "id": "3212d9ab1f71b040",
@@ -1123,7 +1541,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-Sunderland AFC"
     },
     {
@@ -1142,7 +1560,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Leeds United FC"
     },
     {
@@ -1161,8 +1579,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Tottenham Hotspur FC-Liverpool FC"
+    },
+    {
+      "id": "0e5537a5e81b7c18",
+      "sport": "Football",
+      "title": "Wealdstone v Worthing",
+      "date": "2027-02-27",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Worthing"
+    },
+    {
+      "id": "7d3148f78cc95b55",
+      "sport": "Rugby Union",
+      "title": "Harlequins v Saracens",
+      "date": "2027-02-27",
+      "time": "15:00",
+      "competition": "PREM Rugby Cup",
+      "venue_id": "the-stoop",
+      "venue": "Twickenham Stoop",
+      "lat": 51.4505,
+      "lon": -0.3418,
+      "distance_miles": 10.0,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Harlequins v Saracens"
     },
     {
       "id": "70bc3a40e824669c",
@@ -1180,7 +1636,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Preston North End FC"
     },
     {
@@ -1199,7 +1655,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-West Ham United FC"
     },
     {
@@ -1218,7 +1674,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-West Ham United FC"
     },
     {
@@ -1237,7 +1693,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Crystal Palace FC"
     },
     {
@@ -1256,7 +1712,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Brentford FC-Ipswich Town FC"
     },
     {
@@ -1275,8 +1731,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Chelsea FC-Coventry City FC"
+    },
+    {
+      "id": "a43d0d607846857e",
+      "sport": "Football",
+      "title": "Sutton United v Gateshead",
+      "date": "2027-03-06",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v Gateshead"
     },
     {
       "id": "e4c512b92093549b",
@@ -1294,7 +1769,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Bristol City FC"
     },
     {
@@ -1313,7 +1788,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-Portsmouth FC"
     },
     {
@@ -1332,8 +1807,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Burnley FC"
+    },
+    {
+      "id": "b7b26e42db536c59",
+      "sport": "Football",
+      "title": "Boreham Wood v Worthing",
+      "date": "2027-03-09",
+      "time": "19:00",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Worthing"
+    },
+    {
+      "id": "c449e9bd1d18ceed",
+      "sport": "Football",
+      "title": "Wealdstone v Sutton United",
+      "date": "2027-03-09",
+      "time": "19:45",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Sutton United"
     },
     {
       "id": "42be571975347741",
@@ -1351,7 +1864,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Chelsea FC-Arsenal FC"
     },
     {
@@ -1370,8 +1883,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Crystal Palace FC-Fulham FC"
+    },
+    {
+      "id": "eaa082bc891b001f",
+      "sport": "Football",
+      "title": "Sutton United v Barrow",
+      "date": "2027-03-13",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "gander-green-lane",
+      "venue": "VBS Community Stadium",
+      "lat": 51.3678,
+      "lon": -0.2055,
+      "distance_miles": 10.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.suttonunited.net/fixtures-2026-27-schedule-revealed/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Sutton United v Barrow"
     },
     {
       "id": "8ed42c235ac0b225",
@@ -1389,7 +1921,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Tottenham Hotspur FC-Nottingham Forest FC"
     },
     {
@@ -1427,7 +1959,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Charlton Athletic FC-Blackburn Rovers FC"
     },
     {
@@ -1446,7 +1978,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Queens Park Rangers FC-Stoke City FC"
     },
     {
@@ -1465,7 +1997,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Watford FC"
     },
     {
@@ -1484,8 +2016,46 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-West Ham United FC-Sheffield United FC"
+    },
+    {
+      "id": "d015501c1cfcfd9f",
+      "sport": "Football",
+      "title": "Boreham Wood v Eastleigh",
+      "date": "2027-03-20",
+      "time": "12:30",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Eastleigh"
+    },
+    {
+      "id": "689c807ad5a42349",
+      "sport": "Football",
+      "title": "Wealdstone v Boston United",
+      "date": "2027-03-20",
+      "time": "12:30",
+      "competition": "National League",
+      "venue_id": "grosvenor-vale",
+      "venue": "Grosvenor Vale",
+      "lat": 51.5697,
+      "lon": -0.4243,
+      "distance_miles": 13.4,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.wealdstonefc.com/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Wealdstone v Boston United"
     },
     {
       "id": "d580f3b880986137",
@@ -1503,7 +2073,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Arsenal FC-Sunderland AFC"
     },
     {
@@ -1522,7 +2092,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Brentford FC-AFC Bournemouth"
     },
     {
@@ -1541,8 +2111,27 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "1-Fulham FC-Liverpool FC"
+    },
+    {
+      "id": "122f65fb9da2ae76",
+      "sport": "Rugby Union",
+      "title": "Saracens v Harlequins",
+      "date": "2027-03-20",
+      "time": "15:00",
+      "competition": "Gallagher PREM",
+      "venue_id": "tottenham",
+      "venue": "Tottenham Hotspur Stadium",
+      "lat": 51.6042,
+      "lon": -0.0662,
+      "distance_miles": 7.2,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://saracens.com/5-must-attend-saracens-fixtures/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Saracens v Harlequins"
     },
     {
       "id": "88d851f9467ae3e3",
@@ -1560,17 +2149,55 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-29T14:27:44Z",
+      "verified_at": "2026-12-29T14:29:04Z",
       "source_id": "2-Millwall FC-Cardiff City FC"
+    },
+    {
+      "id": "b930d6265b872db3",
+      "sport": "Football",
+      "title": "Boreham Wood v Hornchurch",
+      "date": "2027-03-26",
+      "time": "15:00",
+      "competition": "National League",
+      "venue_id": "meadow-park",
+      "venue": "Meadow Park",
+      "lat": 51.6616,
+      "lon": -0.2706,
+      "distance_miles": 12.3,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.borehamwoodfootballclub.co.uk/fixtures-results/",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Boreham Wood v Hornchurch"
+    },
+    {
+      "id": "b745042c9ab3672a",
+      "sport": "Rugby Union",
+      "title": "Harlequins v Exeter Chiefs",
+      "date": "2027-03-27",
+      "time": null,
+      "competition": "Gallagher PREM",
+      "venue_id": "the-stoop",
+      "venue": "Twickenham Stoop",
+      "lat": 51.4505,
+      "lon": -0.3418,
+      "distance_miles": 10.0,
+      "status": "scheduled",
+      "source": "Curated official listing",
+      "source_url": "https://www.quins.co.uk/matches/first-team-fixtures",
+      "confidence": "official",
+      "verified_at": "2026-12-29",
+      "source_id": "Harlequins v Exeter Chiefs"
     }
   ],
   "sources": [
     {
       "name": "Curated official listings",
       "state": "ok",
-      "count": 13,
+      "count": 46,
       "detail": "Manually verified dates; changes are not automatically checked",
-      "checked_at": "2026-12-29T14:27:44Z"
+      "checked_at": "2026-12-29T14:29:04Z"
     },
     {
       "name": "Ticketmaster",
@@ -1584,7 +2211,7 @@
       "state": "ok",
       "count": 69,
       "detail": "ok (69 events from 2 files); 2 files unavailable (verify source coverage)",
-      "checked_at": "2026-12-29T14:27:44Z"
+      "checked_at": "2026-12-29T14:29:04Z"
     },
     {
       "name": "Football-data.org",
@@ -1598,14 +2225,14 @@
       "state": "limited",
       "count": 0,
       "detail": "limited free-tier sample (0 events; NOT complete National League coverage)",
-      "checked_at": "2026-12-29T14:27:44Z"
+      "checked_at": "2026-12-29T14:29:04Z"
     },
     {
       "name": "Official ICS/JSON-LD feeds",
       "state": "not_configured",
       "count": 0,
       "detail": "no additional official feeds configured",
-      "checked_at": "2026-12-29T14:27:44Z"
+      "checked_at": "2026-12-29T14:29:04Z"
     }
   ],
   "notice": "Data coverage is incomplete until source integrations are configured and verified. Check the organiser before travelling."
