@@ -1,86 +1,10 @@
 {
-  "generated_at": "2026-12-30T12:55:18Z",
-  "window_start": "2026-12-30",
-  "window_end": "2027-03-29",
+  "generated_at": "2026-12-31T13:13:23Z",
+  "window_start": "2026-12-31",
+  "window_end": "2027-03-30",
   "radius_miles": 15,
   "centre": "Charing Cross, London",
   "events": [
-    {
-      "id": "a5214cee35a9eb4b",
-      "sport": "Darts",
-      "title": "PDC World Darts Championship — Afternoon session",
-      "date": "2026-12-30",
-      "time": "12:30",
-      "competition": "PDC World Championship",
-      "venue_id": "alexandra-palace",
-      "venue": "Alexandra Palace",
-      "lat": 51.5941,
-      "lon": -0.1295,
-      "distance_miles": 6.0,
-      "status": "scheduled",
-      "source": "Curated official listing",
-      "source_url": "https://ideo.pdc.tv/wcfaq",
-      "confidence": "official",
-      "verified_at": "2026-12-29",
-      "source_id": "PDC World Darts Championship — Afternoon session"
-    },
-    {
-      "id": "10b2199da3b121e8",
-      "sport": "Darts",
-      "title": "PDC World Darts Championship — Evening session",
-      "date": "2026-12-30",
-      "time": "19:00",
-      "competition": "PDC World Championship",
-      "venue_id": "alexandra-palace",
-      "venue": "Alexandra Palace",
-      "lat": 51.5941,
-      "lon": -0.1295,
-      "distance_miles": 6.0,
-      "status": "scheduled",
-      "source": "Curated official listing",
-      "source_url": "https://ideo.pdc.tv/wcfaq",
-      "confidence": "official",
-      "verified_at": "2026-12-29",
-      "source_id": "PDC World Darts Championship — Evening session"
-    },
-    {
-      "id": "fb30836405dac37f",
-      "sport": "Football",
-      "title": "Crystal Palace FC v AFC Bournemouth",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "competition": "Premier League",
-      "venue_id": "selhurst-park",
-      "venue": "Selhurst Park",
-      "lat": 51.3983,
-      "lon": -0.0855,
-      "distance_miles": 7.8,
-      "status": "scheduled",
-      "source": "OpenFootball",
-      "source_url": "https://www.cpfc.co.uk/matches",
-      "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
-      "source_id": "1-Crystal Palace FC-AFC Bournemouth"
-    },
-    {
-      "id": "c6f0e1ba724cf253",
-      "sport": "Football",
-      "title": "Fulham FC v Arsenal FC",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "competition": "Premier League",
-      "venue_id": "craven-cottage",
-      "venue": "Craven Cottage",
-      "lat": 51.4749,
-      "lon": -0.2217,
-      "distance_miles": 4.6,
-      "status": "scheduled",
-      "source": "OpenFootball",
-      "source_url": "https://www.fulhamfc.com/fixtures",
-      "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
-      "source_id": "1-Fulham FC-Arsenal FC"
-    },
     {
       "id": "db36976169534057",
       "sport": "Darts",
@@ -135,7 +59,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Wolverhampton Wanderers FC"
     },
     {
@@ -173,7 +97,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Ipswich Town FC"
     },
     {
@@ -192,7 +116,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Brentford FC-Crystal Palace FC"
     },
     {
@@ -268,7 +192,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Chelsea FC-Newcastle United FC"
     },
     {
@@ -306,7 +230,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Brentford FC"
     },
     {
@@ -325,7 +249,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Crystal Palace FC-Chelsea FC"
     },
     {
@@ -344,7 +268,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Fulham FC-Tottenham Hotspur FC"
     },
     {
@@ -401,7 +325,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Brentford FC-Brighton & Hove Albion FC"
     },
     {
@@ -420,7 +344,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Chelsea FC-Sunderland AFC"
     },
     {
@@ -439,7 +363,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Tottenham Hotspur FC-Leeds United FC"
     },
     {
@@ -458,7 +382,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-Watford FC"
     },
     {
@@ -477,7 +401,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-Birmingham City FC"
     },
     {
@@ -496,7 +420,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Swansea City AFC"
     },
     {
@@ -534,7 +458,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Newcastle United FC"
     },
     {
@@ -572,7 +496,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Crystal Palace FC-Tottenham Hotspur FC"
     },
     {
@@ -591,7 +515,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Fulham FC-Aston Villa FC"
     },
     {
@@ -629,7 +553,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-Middlesbrough FC"
     },
     {
@@ -648,7 +572,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-Southampton FC"
     },
     {
@@ -686,7 +610,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Birmingham City FC"
     },
     {
@@ -724,7 +648,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Cardiff City FC"
     },
     {
@@ -762,7 +686,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Brentford FC-Manchester United FC"
     },
     {
@@ -781,7 +705,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Chelsea FC-Nottingham Forest FC"
     },
     {
@@ -819,7 +743,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Tottenham Hotspur FC-Sunderland AFC"
     },
     {
@@ -838,7 +762,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-West Bromwich Albion FC"
     },
     {
@@ -857,7 +781,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Blackburn Rovers FC"
     },
     {
@@ -895,7 +819,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Liverpool FC"
     },
     {
@@ -914,7 +838,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Crystal Palace FC-Coventry City FC"
     },
     {
@@ -933,7 +857,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Fulham FC-Manchester City FC"
     },
     {
@@ -971,7 +895,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-Wolverhampton Wanderers FC"
     },
     {
@@ -990,7 +914,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-Millwall FC"
     },
     {
@@ -1028,7 +952,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Crystal Palace FC-Brentford FC"
     },
     {
@@ -1047,7 +971,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Fulham FC-Nottingham Forest FC"
     },
     {
@@ -1066,7 +990,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Tottenham Hotspur FC-Manchester City FC"
     },
     {
@@ -1123,7 +1047,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Blackburn Rovers FC"
     },
     {
@@ -1142,7 +1066,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-West Bromwich Albion FC"
     },
     {
@@ -1218,7 +1142,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-Burnley FC"
     },
     {
@@ -1237,7 +1161,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Lincoln City FC"
     },
     {
@@ -1275,7 +1199,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Fulham FC"
     },
     {
@@ -1294,7 +1218,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Brentford FC-Coventry City FC"
     },
     {
@@ -1313,7 +1237,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Chelsea FC-Ipswich Town FC"
     },
     {
@@ -1370,7 +1294,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-Cardiff City FC"
     },
     {
@@ -1389,7 +1313,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Millwall FC"
     },
     {
@@ -1446,7 +1370,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Crystal Palace FC-Sunderland AFC"
     },
     {
@@ -1465,7 +1389,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Fulham FC-Leeds United FC"
     },
     {
@@ -1484,7 +1408,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Tottenham Hotspur FC-Liverpool FC"
     },
     {
@@ -1541,7 +1465,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Preston North End FC"
     },
     {
@@ -1560,7 +1484,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-West Ham United FC"
     },
     {
@@ -1579,7 +1503,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-West Ham United FC"
     },
     {
@@ -1598,7 +1522,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Crystal Palace FC"
     },
     {
@@ -1617,7 +1541,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Brentford FC-Ipswich Town FC"
     },
     {
@@ -1636,7 +1560,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Chelsea FC-Coventry City FC"
     },
     {
@@ -1674,7 +1598,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Bristol City FC"
     },
     {
@@ -1693,7 +1617,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-Portsmouth FC"
     },
     {
@@ -1712,7 +1636,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Burnley FC"
     },
     {
@@ -1769,7 +1693,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.chelseafc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Chelsea FC-Arsenal FC"
     },
     {
@@ -1788,7 +1712,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.cpfc.co.uk/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Crystal Palace FC-Fulham FC"
     },
     {
@@ -1826,7 +1750,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.tottenhamhotspur.com/fixtures/",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Tottenham Hotspur FC-Nottingham Forest FC"
     },
     {
@@ -1864,7 +1788,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.charltonafc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Charlton Athletic FC-Blackburn Rovers FC"
     },
     {
@@ -1883,7 +1807,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.qpr.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Queens Park Rangers FC-Stoke City FC"
     },
     {
@@ -1902,7 +1826,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Watford FC"
     },
     {
@@ -1921,7 +1845,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.whufc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-West Ham United FC-Sheffield United FC"
     },
     {
@@ -1978,7 +1902,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.arsenal.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Arsenal FC-Sunderland AFC"
     },
     {
@@ -1997,7 +1921,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.brentfordfc.com/en/matches",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Brentford FC-AFC Bournemouth"
     },
     {
@@ -2016,7 +1940,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.fulhamfc.com/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "1-Fulham FC-Liverpool FC"
     },
     {
@@ -2054,7 +1978,7 @@
       "source": "OpenFootball",
       "source_url": "https://www.millwallfc.co.uk/fixtures",
       "confidence": "provisional",
-      "verified_at": "2026-12-30T12:55:18Z",
+      "verified_at": "2026-12-31T13:13:23Z",
       "source_id": "2-Millwall FC-Cardiff City FC"
     },
     {
@@ -2119,9 +2043,9 @@
     {
       "name": "Curated official listings",
       "state": "ok",
-      "count": 44,
+      "count": 42,
       "detail": "Manually verified dates; changes are not automatically checked",
-      "checked_at": "2026-12-30T12:55:18Z"
+      "checked_at": "2026-12-31T13:13:23Z"
     },
     {
       "name": "Ticketmaster",
@@ -2133,9 +2057,9 @@
     {
       "name": "OpenFootball",
       "state": "ok",
-      "count": 67,
-      "detail": "ok (67 events from 2 files); 2 files unavailable (verify source coverage)",
-      "checked_at": "2026-12-30T12:55:18Z"
+      "count": 65,
+      "detail": "ok (65 events from 2 files); 2 files unavailable (verify source coverage)",
+      "checked_at": "2026-12-31T13:13:23Z"
     },
     {
       "name": "Football-data.org",
@@ -2149,14 +2073,14 @@
       "state": "limited",
       "count": 0,
       "detail": "limited free-tier sample (0 events; NOT complete National League coverage)",
-      "checked_at": "2026-12-30T12:55:18Z"
+      "checked_at": "2026-12-31T13:13:23Z"
     },
     {
       "name": "Official ICS/JSON-LD feeds",
       "state": "not_configured",
       "count": 0,
       "detail": "no additional official feeds configured",
-      "checked_at": "2026-12-30T12:55:18Z"
+      "checked_at": "2026-12-31T13:13:23Z"
     }
   ],
   "notice": "Data coverage is incomplete until source integrations are configured and verified. Check the organiser before travelling."
